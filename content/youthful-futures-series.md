@@ -39,7 +39,7 @@ The question running through the series is simple:
 
 ### Series SEO
 
-**SEO title:** Youthful Futures: Growing Up in a Changing World
+**SEO title:** Growing Up in a Changing World: 12 Essays | Youthful Futures
 
 **Meta description:** A 12-part global series on how technology, education, work, gender, belonging and adulthood are changing for people aged roughly 13 to 30.
 
@@ -96,11 +96,11 @@ So perhaps generation is not the most useful unit of analysis.
 
 What seems more interesting is **transition**.
 
-Between roughly 13 and 30, human beings pass through an unusual concentration of transitions. They move from dependence toward autonomy. From education toward work. From families they inherit toward relationships and perhaps families they choose. From identities largely organised for them toward identities they construct for themselves.
+Between roughly 13 and 30, human beings pass through an unusual concentration of transitions. They move from dependence toward autonomy. From [education toward work](/youthful-futures/the-broken-handoff/). From families they inherit toward relationships and perhaps families they choose. From identities largely organised for them toward identities they construct for themselves.
 
 They acquire political beliefs, sexual identities, professional ambitions, financial responsibilities and ideas about what a good life looks like.
 
-And the institutions surrounding these transitions are changing at different speeds.
+And the institutions surrounding these transitions are [changing at different speeds](/youthful-futures/adulthood-changed/).
 
 A teenager can access more information than the largest libraries available to previous generations, but still attend a school organised around information scarcity.
 
@@ -204,7 +204,7 @@ It can also create a strange inversion of expertise.
 
 A young person may know considerably more than their parent about a particular online culture, piece of software, game or political controversy. The parent retains authority. The child may possess more domain knowledge.
 
-Schools face the same problem.
+[Schools face the same problem](/youthful-futures/personalised-everywhere-standardised-at-school/).
 
 The teacher is no longer automatically the person in the room with the greatest access to information. That does not make the teacher unnecessary. It makes the teacher's role harder.
 
@@ -384,7 +384,7 @@ That contrast is important.
 
 There are children whose futures are constrained because they cannot access enough education, and children whose futures feel constrained by the fear that no amount of education will be enough.
 
-Both are questions of opportunity.
+Both are [questions of opportunity](/youthful-futures/same-age-different-amounts-of-freedom/).
 
 What worries me about the résumé childhood is not that young people work hard.
 
@@ -484,9 +484,9 @@ And perhaps that is the question worth asking before we add the next class, cred
 
 **Dek:** Young people live in systems that constantly adapt to them, until they enter one of the most consequential systems in their lives.
 
-**SEO title:** Personalised Everywhere, Standardised at School | Youthful Futures
+**SEO title:** Personalised Apps, Standardised Schools | Youthful Futures
 
-**Meta description:** AI can personalise explanations instantly, but schools still rely on common pace and common assessments. Which parts of education should be shared and which should adapt?
+**Meta description:** AI can personalise explanations instantly, but schools still rely on a common pace and assessment. Which parts of education should adapt?
 
 **Tags:** education, assessment, AI, personalisation, schools
 
@@ -596,7 +596,7 @@ Why does one child have to stop because the lesson is over while another is expe
 
 And if two students can demonstrate the same mathematical reasoning through different contexts, how much should the context matter?
 
-AI makes these questions harder to avoid because it exposes how much variation was always possible.
+[AI makes these questions harder to avoid](/youthful-futures/ai-arrived-before-apprenticeship/) because it exposes how much variation was always possible.
 
 The constraint was partly economic.
 
@@ -756,7 +756,7 @@ If AI produces the output and removes those encounters, we need another way to p
 
 Schools face exactly the same problem.
 
-Employers may have to confront it even faster.
+Employers may have to [confront it even faster](/youthful-futures/the-broken-handoff/).
 
 For decades, organisations have complained that graduates arrive without experience while relying on junior positions to create experienced workers.
 
@@ -961,9 +961,9 @@ None is a reliable map.
 
 Maybe what young people need from us is not another promise that following the correct sequence will make everything work.
 
-Maybe they need institutions that stay with them slightly longer while they learn how uncertain the sequence actually is.
+Maybe they need institutions that stay with them slightly longer while they learn how [uncertain the sequence actually is](/youthful-futures/adulthood-has-lost-its-timetable/).
 
-We have built enormous systems to prepare young people for the future.
+We have built [enormous systems to prepare young people for the future](/youthful-futures/adulthood-changed/).
 
 Then, at the exact moment the future begins, we often tell them to figure it out.
 
@@ -1149,7 +1149,7 @@ UNFPA's 2026 survey gives us a glimpse of what young adults say they actually wa
 
 These are not people rejecting conventional adulthood.
 
-Many are waiting to feel capable of sustaining it.
+Many are [waiting to feel capable of sustaining it](/youthful-futures/adulthood-changed/).
 
 Perhaps that is why the promise of education needs updating.
 
@@ -1308,7 +1308,7 @@ It is also why I am wary of stories about extraordinarily resilient young people
 
 Those stories can be genuinely inspiring.
 
-They can also allow adults to admire someone's resilience rather than ask why so much resilience was required.
+They can also allow adults to admire someone's resilience rather than ask [why so much resilience was required](/youthful-futures/adulthood-changed/).
 
 The goal should not be to produce young people capable of surviving every obstacle we place in front of them.
 
@@ -1356,7 +1356,7 @@ Before asking what a young person chose, it may be worth asking:
 
 **Dek:** Young men and women are increasingly reporting very different views of gender and equality. The harder question is how they came to experience the same society so differently.
 
-**SEO title:** Are Boys and Girls Growing Up in Different Worlds? | Youthful Futures
+**SEO title:** Are Boys and Girls in Different Worlds? | Youthful Futures
 
 **Meta description:** Global surveys reveal a striking gender gap among young adults on feminism and equality. Are young men and women losing a shared account of reality?
 
@@ -1462,7 +1462,7 @@ It is **shared reality**.
 
 Can two people enter a conversation about gender without first having to invalidate the other's experience?
 
-Can boys discuss loneliness without blaming women?
+Can boys discuss [loneliness](/youthful-futures/where-do-young-people-go-to-belong/) without blaming women?
 
 Can girls discuss sexism without being asked to reassure boys?
 
@@ -1594,7 +1594,7 @@ That matters because belonging rarely emerges through one spectacular interactio
 
 It develops through seeing someone again and again without needing a reason.
 
-Modern institutions sometimes make that harder.
+[Modern institutions](/youthful-futures/adulthood-changed/) sometimes make that harder.
 
 University students may commute rather than live near campus.
 
@@ -1673,7 +1673,7 @@ Because telling someone to spend less time online does not answer the question w
 
 **SEO title:** Adulthood Has Lost Its Timetable | Youthful Futures
 
-**Meta description:** Work, housing, marriage and parenthood no longer arrive in one reliable sequence. More freedom has expanded adulthood while making it harder to know whether you are behind.
+**Meta description:** Work, housing, marriage and parenthood no longer arrive in one reliable sequence. Adulthood has more freedom, and more worry about being behind.
 
 **Tags:** adulthood, family, housing, work, young adults
 
@@ -1781,7 +1781,7 @@ Childcare affects whether both adults can work.
 
 Work affects financial security.
 
-The milestones are connected.
+The [milestones are connected](/youthful-futures/adulthood-changed/).
 
 When one moves, the others move.
 
@@ -1891,7 +1891,7 @@ It is:
 
 **Dek:** Many behaviours described as generational flaws make more sense when we look at the systems young people are adapting to.
 
-**SEO title:** Young People Are Not Failing Adulthood. Adulthood Changed. | Youthful Futures
+**SEO title:** Why Adulthood Changed for Young People | Youthful Futures
 
 **Meta description:** The final Youthful Futures essay asks whether we have mistaken adaptations to new economic, technological and social conditions for flaws in young people.
 
@@ -1975,7 +1975,7 @@ That is precisely why blaming young people gets us nowhere.
 
 The task is to understand the system producing the behaviour.
 
-Three large changes sit underneath much of this series.
+Three large changes sit underneath much of [this series](/youthful-futures/).
 
 The first is **abundance**.
 
@@ -2019,7 +2019,7 @@ Children are already living inside them.
 
 The mismatch may be the defining problem.
 
-We have an education system largely designed around a world where information was scarce, while young people live in one where answers are abundant.
+We have an education system largely designed around a world where [information was scarce](/youthful-futures/adult-information-child-power/), while young people live in one where answers are abundant.
 
 We tell young people to acquire experience while AI begins automating beginner work.
 

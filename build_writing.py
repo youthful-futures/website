@@ -8,16 +8,15 @@ import html
 import re
 from pathlib import Path
 
+import shell as S
+from shell import page
+
 ROOT = Path(__file__).parent
 SOURCE = ROOT / "content/youthful-futures-series.md"
-SITE = "https://youthfulfutures.org"
+SITE = S.SITE
 SERIES = "Youthful Futures"
 OLD_PREFIX = "/youthful-futures/"   # slugs in the hand-off
 NEW_PREFIX = "/writing/"            # where they live on this site
-
-CSP = ("default-src 'none'; script-src 'none'; style-src 'self'; img-src 'self'; "
-       "font-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests")
-
 
 # ---------- Markdown subset ----------
 
@@ -93,70 +92,7 @@ def parse():
             "seo_desc": seo_desc, "essays": essays}
 
 
-# ---------- Page shell ----------
-
-def page(title, description, canonical, body, og_type="website"):
-    return f"""<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="{CSP}">
-<meta name="referrer" content="no-referrer">
-<title>{html.escape(title)}</title>
-<meta name="description" content="{html.escape(description)}">
-<meta name="theme-color" content="#29245C">
-<meta property="og:title" content="{html.escape(title)}">
-<meta property="og:description" content="{html.escape(description)}">
-<meta property="og:type" content="{og_type}">
-<meta property="og:url" content="{SITE}{canonical}">
-<meta property="og:image" content="{SITE}/assets/img/04-First-post-1200x627.png">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="{SITE}{canonical}">
-<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32">
-<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/style.css">
-</head>
-<body>
-
-<a class="skip" href="#main">Skip to content</a>
-
-<header class="nav">
-  <div class="wrap nav__inner">
-    <a href="/" class="nav__logo" aria-label="Youthful Futures home">
-      <img src="/assets/img/wordmark-horizontal-indigo.svg" alt="Youthful Futures" width="216" height="32">
-    </a>
-    <nav aria-label="Primary">
-      <ul class="nav__links">
-        <li><a href="/#about">About</a></li>
-        <li><a href="/#work">Our work</a></li>
-        <li><a href="/writing/">Writing</a></li>
-        <li><a href="/#connect">Connect</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
-
-<main id="main">
-{body}
-</main>
-
-<footer class="footer">
-  <div class="wrap footer__grid">
-    <img src="/assets/img/wordmark-stacked-reverse.svg" alt="Youthful Futures" width="150" height="69">
-    <p class="footer__tag">Many futures. Every young person.</p>
-    <nav class="footer__links" aria-label="Legal">
-      <a href="/privacy.html">Privacy</a>
-      <a href="/terms.html">Terms</a>
-      <a href="mailto:contact@youthfulfutures.org">Contact</a>
-    </nav>
-    <p class="footer__small">© 2026 Youthful Futures</p>
-  </div>
-</footer>
-</body>
-</html>
-"""
+# ---------- Page shell: see site.py ----------
 
 
 def minutes(essay):
@@ -166,26 +102,22 @@ def minutes(essay):
 
 def card(e, heading="h3"):
     return f"""<li class="essay">
-          <a href="/writing/{e['slug']}/">
-            <span class="essay__num">{e['num']:02d}</span>
-            <{heading} class="essay__title">{inline(e['title'])}</{heading}>
-            <p class="essay__dek">{inline(e['dek'])}</p>
-            <span class="essay__meta">{minutes(e)} min read</span>
-          </a>
+          <span class="essay__num">{e['num']:02d}</span>
+          <{heading} class="essay__title"><a href="/writing/{e['slug']}/">{inline(e['title'])}</a></{heading}>
+          <p class="essay__dek">{inline(e['dek'])}</p>
+          <span class="essay__meta">{minutes(e)} min read</span>
         </li>"""
 
 
 def node(e):
     """One essay on the series timeline."""
     return f"""<li class="node">
-          <a href="/writing/{e['slug']}/">
-            <span class="node__num">{e['num']:02d}</span>
-            <span class="node__text">
-              <h2 class="node__title">{inline(e['title'])}</h2>
-              <span class="node__dek">{inline(e['dek'])}</span>
-            </span>
-            <span class="node__meta">{minutes(e)} min</span>
-          </a>
+          <span class="node__num">{e['num']:02d}</span>
+          <div class="node__text">
+            <h2 class="node__title"><a href="/writing/{e['slug']}/">{inline(e['title'])}</a></h2>
+            <p class="node__dek">{inline(e['dek'])}</p>
+          </div>
+          <span class="node__meta">{minutes(e)} min</span>
         </li>"""
 
 
@@ -209,14 +141,22 @@ def series_page(data):
 
   <section class="series-about" aria-labelledby="about-series">
     <div class="wrap">
-      <p class="label label--celadon" id="about-series">About the series</p>
+      <h2 class="label label--celadon" id="about-series">About the series</h2>
       <p class="series-about__standfirst">{inline(data['standfirst'])}</p>
       <div class="prose prose--article">
 {intro}
       </div>
     </div>
   </section>"""
-    return page(data["seo_title"], data["seo_desc"], "/writing/", body)
+    schema = S.jsonld(
+        {"@type": "CollectionPage", "@id": f"{SITE}/writing/#collection", "url": f"{SITE}/writing/",
+         "name": "Growing Up in a Changing World", "description": data["seo_desc"], "inLanguage": "en-GB",
+         "isPartOf": {"@id": f"{SITE}/#website"}, "publisher": S.org_ref(), "author": S.founder_person(),
+         "mainEntity": {"@type": "ItemList", "numberOfItems": len(data["essays"]), "itemListElement": [
+             {"@type": "ListItem", "position": e["num"], "url": f"{SITE}/writing/{e['slug']}/", "name": e["title"]}
+             for e in data["essays"]]}},
+        S.breadcrumbs(("Writing", "/writing/")))
+    return page(data["seo_title"], data["seo_desc"], "/writing/", body, schema=schema)
 
 
 def essay_page(e, prev, nxt):
@@ -236,7 +176,7 @@ def essay_page(e, prev, nxt):
         <p class="label label--celadon"><a href="/writing/">{SERIES}</a> · Essay {e['num']} of 12</p>
         <h1>{inline(e['title'])}</h1>
         <p class="essay-head__dek">{inline(e['dek'])}</p>
-        <p class="essay-head__meta">{minutes(e)} min read</p>
+        <p class="essay-head__meta">By <a href="/about/#prasanth-nori">{S.FOUNDER['name']}</a> · <time datetime="{S.PUBLISHED}">{S.human_date(S.PUBLISHED)}</time> · {minutes(e)} min read</p>
       </div>
     </header>
 
@@ -246,6 +186,14 @@ def essay_page(e, prev, nxt):
       </div>
 
       <aside class="essay-foot">
+        <div class="author-card">
+          <img src="{S.FOUNDER['photo']}" alt="{S.FOUNDER['name']}" width="800" height="1000" loading="lazy">
+          <div>
+            <p class="author-card__name"><a href="/about/#prasanth-nori">{S.FOUNDER['name']}</a></p>
+            <p class="author-card__bio">Founder of Youthful Futures and author of the series <a href="/writing/">Growing Up in a Changing World</a>.</p>
+          </div>
+        </div>
+
         <details class="sources" open>
           <summary>Sources and notes</summary>
           <ol>
@@ -268,7 +216,17 @@ def essay_page(e, prev, nxt):
       </aside>
     </div>
   </article>"""
-    return page(e["seo_title"], e["description"], f"/writing/{e['slug']}/", body, og_type="article")
+    url = f"{SITE}/writing/{e['slug']}/"
+    schema = S.jsonld(
+        {"@type": "Article", "@id": f"{url}#article", "mainEntityOfPage": url,
+         "headline": e["title"], "description": e["description"], "inLanguage": "en-GB",
+         "image": f"{SITE}/assets/img/04-First-post-1200x627.png",
+         "wordCount": sum(len(p.split()) for p in e["body"]), "keywords": ", ".join(e["tags"]),
+         "datePublished": S.PUBLISHED, "dateModified": S.UPDATED,
+         "author": S.founder_person(), "publisher": S.org_ref(),
+         "isPartOf": {"@id": f"{SITE}/writing/#collection"}, "position": e["num"]},
+        S.breadcrumbs(("Writing", "/writing/"), (e["title"], f"/writing/{e['slug']}/")))
+    return page(e["seo_title"], e["description"], f"/writing/{e['slug']}/", body, og_type="article", schema=schema)
 
 
 def build():
@@ -282,10 +240,6 @@ def build():
         d.mkdir(exist_ok=True)
         (d / "index.html").write_text(essay_page(e, es[i - 1] if i else None, es[i + 1] if i + 1 < len(es) else None))
 
-    urls = ["/", "/writing/"] + [f"/writing/{e['slug']}/" for e in es] + ["/privacy.html", "/terms.html"]
-    (ROOT / "sitemap.xml").write_text(
-        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"  <url><loc>{SITE}{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     print(f"writing/ built: series page + {len(es)} essays")
     return data
 

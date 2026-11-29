@@ -1,20 +1,30 @@
 # Youthful Futures — website
 
-Single-page landing site. Static HTML/CSS, no dependencies.
+Static site for https://youthfulfutures.org, hosted on GitHub Pages. No dependencies.
 
-- Edit copy in `src/index.html`, then run `python3 build.py` to regenerate `index.html` (it inlines the Open paths artwork into the hero).
-- Styles: `assets/style.css` (brand colours and Manrope from the identity kit).
-- Preview: `python3 -m http.server` and open http://localhost:8000.
+## Build
 
-Writing: the 12-essay *Youthful Futures* series lives in `content/youthful-futures-series.md` (edited copy of the hand-off). `python3 build.py` regenerates `writing/` (series page + one page per essay, footnotes, related links, previous/next), the home page's latest-essays cards and `sitemap.xml`. Edit the Markdown, never the generated HTML. No byline or dates yet (add in `build_writing.py` when confirmed).
+    python3 build.py
 
-Pages: `index.html` (built), `privacy.html`, `terms.html`, `404.html`. Hosted on GitHub Pages at youthfulfutures.org (`CNAME`).
+Edit the sources, never the generated HTML:
 
-Privacy by design: no cookies, analytics, forms or third-party requests; all fonts are self-hosted. If you add any of these, update `privacy.html` first.
+- `shell.py`: the shared `<head>`, header menu, footer, social links, founder details, dates and structured data (JSON-LD) for every page.
+- `src/*.html`: page bodies (`home`, `about`, `partners`, `privacy`, `terms`, `404`).
+- `content/youthful-futures-series.md`: the 12-essay *Growing Up in a Changing World* series. `build_writing.py` turns it into `writing/`, one page per essay with byline, sources, related reading and previous/next.
+- `assets/style.css`, `assets/main.js` (home page only).
 
-To do later:
-- **People**: the section was removed for now. Its styles are still in `assets/style.css` (`.team`, `.person`) for when it returns.
-- **Art × Youthful Futures / Tvarita**: removed for now; add back to Our work (and a Partners row) when ready. Bodoni Moda would need self-hosting again.
-- **Legal details**: add the organisation's legal name and address to `privacy.html` and a governing-law clause to `terms.html` once established (see the HTML comments).
+`build.py` also writes `sitemap.xml`. When content changes substantively, bump `UPDATED` in `shell.py` so the sitemap's `<lastmod>` stays honest.
 
-Security: every page sets a strict Content Security Policy (self-only, no inline scripts or styles) and no-referrer. Keep JavaScript in `assets/main.js` and avoid inline `style=` attributes, or the policy will block them. Contact for security reports: `/.well-known/security.txt`.
+Preview: `python3 -m http.server` and open http://localhost:8000.
+
+## Rules this site keeps
+
+- Privacy by design: no cookies, analytics, forms or third-party requests; fonts (Manrope, woff2, Latin subset) are self-hosted. Update `privacy.html` before adding anything that changes this.
+- Security: a strict Content Security Policy on every page (no inline scripts or styles; JSON-LD data blocks are fine). Keep JavaScript in `assets/main.js`.
+- Claims: no invented people, numbers, locations or legal status. Structured data uses verified facts only.
+
+## Still to add when confirmed
+
+- The organisation's legal name and address (privacy page, structured data).
+- More team members, partners and a fuller founder bio (`src/about.html`).
+- Art × Youthful Futures (removed for now).
