@@ -28,7 +28,7 @@ SOCIAL = [
 ]
 
 PUBLISHED = "2026-10-24"   # the site and essay series went live
-UPDATED = "2026-11-29"     # last substantive content change (bylines, About, Partners)
+UPDATED = "2026-11-29"     # last substantive content change (bylines, About, Partners, founder bio)
 
 NAV = [("About", "/about/"), ("Partners", "/partners/"), ("Writing", "/writing/"), ("Contact", "/#connect")]
 
@@ -80,6 +80,9 @@ def founder_person():
         "image": f"{SITE}{FOUNDER['photo']}",
         "url": f"{SITE}{FOUNDER['url']}",
         "worksFor": org_ref(),
+        "alumniOf": {"@type": "CollegeOrUniversity", "name": "Harvard Graduate School of Education"},
+        "description": ("Founder of Youthful Futures. Former Teach For India teacher, Harvard Graduate "
+                        "School of Education Ed.M. (2019), co-founder of the learning platform Upepo."),
     }
 
 

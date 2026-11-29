@@ -190,7 +190,7 @@ def essay_page(e, prev, nxt):
           <img src="{S.FOUNDER['photo']}" alt="{S.FOUNDER['name']}" width="800" height="1000" loading="lazy">
           <div>
             <p class="author-card__name"><a href="/about/#prasanth-nori">{S.FOUNDER['name']}</a></p>
-            <p class="author-card__bio">Founder of Youthful Futures and author of the series <a href="/writing/">Growing Up in a Changing World</a>.</p>
+            <p class="author-card__bio">Founder of Youthful Futures and author of <a href="/writing/">Growing Up in a Changing World</a>. Former Teach For India teacher, Harvard Graduate School of Education (Ed.M.) and co-founder of the learning platform Upepo.</p>
           </div>
         </div>
 
