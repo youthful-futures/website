@@ -81,8 +81,11 @@ def founder_person():
         "url": f"{SITE}{FOUNDER['url']}",
         "worksFor": org_ref(),
         "alumniOf": {"@type": "CollegeOrUniversity", "name": "Harvard Graduate School of Education"},
-        "description": ("Founder of Youthful Futures. Former Teach For India teacher, Harvard Graduate "
-                        "School of Education Ed.M. (2019), co-founder of the learning platform Upepo."),
+        "description": ("Founder of Youthful Futures and Head of Field Projects at Anandi School. Formerly "
+                        "Head of Research at Wayground and Outreach and Engagement Manager at the Scratch "
+                        "Foundation; co-founder of Upepo; Teach For India Fellow; Harvard Graduate School of "
+                        "Education Ed.M. (2019)."),
+        "sameAs": ["https://prasanthnori.com/"],
     }
 
 
