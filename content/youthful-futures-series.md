@@ -64,30 +64,31 @@ The question running through the series is simple:
 
 **Slug:** `/youthful-futures/13-to-30-is-not-a-generation/`
 
-**Dek:** Why age is a poor way to define a youth programme, and what funders could look at too.
+**Dek:** Youth, Gen Z, kids these days. One label is hiding many different generations.
 
 **SEO title:** 13 to 30 Is Not a Generation | Youthful Futures
 
-**Meta description:** Youth programmes are usually defined by age. Prasanth Nori on what that hides, and why funders should look at the transitions people are in.
+**Meta description:** Between 13 and 30 there are many generations. Prasanth Nori on why we should stop putting young people under one label, and be more specific.
 
-**Tags:** youth, funders, philanthropy, transitions, demography
+**Tags:** youth, generations, Gen Z, Gen Alpha, demography
 
 **Suggested related articles:** [Adult Information, Child Power](/youthful-futures/adult-information-child-power/), [The Broken Handoff](/youthful-futures/the-broken-handoff/), [Adulthood Has Lost Its Timetable](/youthful-futures/adulthood-has-lost-its-timetable/)
 
-When people talk about why youth programmes are so hard to get right, they usually point to delivery: trained facilitators, short grant cycles, reporting, partners stretched across too many projects. That is definitely a real problem. But I'm convinced an equally big reason sits in the design, long before anyone is hired or a first session is run. It comes down to defining the group by age, then asking one curriculum, one calendar and one set of indicators to work for people whose lives have very little in common.
+When people talk about young people, they usually reach for one word: youth, Gen Z, kids these days. Then come the claims: they're anxious, entitled, addicted to their phones, more progressive, less patient. Some of these patterns are real for some people. But I'm convinced the bigger problem is the label itself. Between 13 and 30 there isn't one generation. There are many, living through the same years at completely different points in their lives, and we keep describing them as if they were one person.
 
-Take a single batch of 18 to 25-year-olds in a skilling programme. One is still in college and can only come after four. Another finished two years ago, has applied everywhere and no longer believes a certificate will help. Someone else is the only earner at home, so every day of training is a day without pay. One has an offer in another city and a family that won't let her move. Another has never used a laptop and is sitting beside someone who has been freelancing online since school -> and all of them fill in the same baseline form and count as the same kind of "youth beneficiary".
+Take someone who is 30 today and someone who is 13. The 30-year-old was in primary or middle school when the first iPhone came out, in their early twenties when the pandemic hit, and around 26 when ChatGPT was released. They may have finished school, learnt to write and started a career before any of it could be done by a machine. The 13-year-old hadn't been born when the iPhone arrived, was in their first years of school when classrooms closed, and was about nine when ChatGPT appeared. By the usual birth-year cut-offs, one is a Millennial and the other is Gen Alpha, with all of Gen Z in between[^01-pewcut] -> and we call the whole lot "youth".
 
-Having worked on grants and inside programmes, I understand why it ends up this way. Most workplaces wouldn't put an intern, a new manager and someone returning after three years of caregiving through the same training because they happen to be 24. But a grant has to draw a line somewhere, and age is easy to check, compare and report. It just hides a lot. In 2025, an estimated 99% of people aged 15 to 24 in high-income countries used the internet. In low-income countries it was 38%.[^01-itu] A digital programme for "youth" is a different proposition in each, even before you get to income, gender, or who is allowed to leave the house.
+Even people born in the same year may share very little. A 21-year-old might be in a university hostel, supporting a family, raising a child, preparing for the same exam for the third time, or running a business from their bedroom. Where they live, how much money is at home, their gender, language, caste or race, and [whether they're allowed to make their own decisions](/youthful-futures/same-age-different-amounts-of-freedom/) can shape their days more than the year on their birth certificate. Even being "digital natives" isn't shared. In 2025, 94% of people in high-income countries were using the internet. In low-income countries, it was 23%.[^01-itu]
 
-What matters more is the transition someone is in: leaving school, [looking for a first job](/youthful-futures/the-broken-handoff/), moving cities, going back to work, starting to support a family. People are often in two or three of these together. In 2023, one in five people aged 15 to 24 globally was not in employment, education or training,[^01-ilo] and that one number covers someone between courses, someone who has given up looking and someone caring for a child full time. They need different things: a stipend, a placement, childcare, a person who picks up the phone. Age gets most of the attention because you can count it. Where someone is stuck takes longer to find out, so it is harder to build into a proposal or a budget.
+Labels stick around because they're easy. They fit in a headline, a survey or a marketing deck, and they let us feel we understand someone before we've asked them anything. The trouble is what they leave out. The teenager offline at home, the young parent and the 28-year-old starting over all disappear behind whoever is most visible online. And we start reading everything as a trait: a 16-year-old is moody because they're Gen Z, when they may just be 16. Even Pew Research Center, which helped define these generations, said in 2023 that it would use the labels less often, partly to avoid stereotypes and oversimplifying people's lives.[^01-pew]
 
-Adding five more years to an age band adds more people to the target while multiplying the schedules, responsibilities, skill levels and constraints colliding in the same programme. Reach matters, but protecting a programme's ability to respond through smaller, better-defined groups, time to understand them before the design is fixed, and budgets that can move once you do, matters just as much.
+None of this means age doesn't matter, or that people growing up at the same time share nothing. Adding one more trait to the Gen Z list makes it longer while hiding more of the differences in age, place, money, freedom and circumstance underneath it. Having a common word is useful, but being specific matters just as much: which young people, how old, where, and living through what? If we can't answer that, we're probably not talking about young people at all. We're talking about a label.
 
 ### Sources and notes
 
-[^01-itu]: International Telecommunication Union, *Facts and Figures 2025: Youth Internet use*. https://www.itu.int/itu-d/reports/statistics/2025/10/15/ff25-youth-internet-use/
-[^01-ilo]: International Labour Organization, *Global Employment Trends for Youth 2024: In figures*. https://www.ilo.org/resource/article/global-employment-trends-youth-2024-figures
+[^01-pewcut]: Pew Research Center, *Where Millennials end and Generation Z begins*, 2019. Pew dates Millennials to births from 1981 to 1996 and Generation Z from 1997. The start of Generation Alpha is a common convention, usually placed in the early 2010s. https://www.pewresearch.org/short-reads/2019/01/17/where-millennials-end-and-generation-z-begins/
+[^01-itu]: International Telecommunication Union, *Facts and Figures 2025*. Estimates for the whole population. https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-Facts-and-Figures.aspx
+[^01-pew]: Pew Research Center, *How Pew Research Center will report on generations moving forward*, 22 May 2023. https://www.pewresearch.org/short-reads/2023/05/22/how-pew-research-center-will-report-on-generations-moving-forward/
 
 ---
 
