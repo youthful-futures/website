@@ -87,6 +87,6 @@ urls = (["/", "/about/", "/partners/", "/writing/"]
         + ["/privacy.html", "/terms.html"])
 write("sitemap.xml",
       '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-      + "".join(f"  <url><loc>{S.SITE}{u}</loc><lastmod>{S.UPDATED}</lastmod></url>\n" for u in urls)
+      + "".join(f"  <url><loc>{S.SITE}{u}</loc><lastmod>{S.REVISED.get(u.strip('/').split('/')[-1], S.UPDATED)}</lastmod></url>\n" for u in urls)
       + "</urlset>\n")
 print(f"built: home, about, partners, legal, 404, sitemap ({len(urls)} URLs)")

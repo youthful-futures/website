@@ -64,81 +64,34 @@ The question running through the series is simple:
 
 **Slug:** `/youthful-futures/13-to-30-is-not-a-generation/`
 
-**Dek:** Before diagnosing Gen Z or Gen Alpha, it may be worth asking whether a generation is even the right unit for understanding young people.
+**Dek:** "Youth" is one small word holding very different lives. A case for funders to look at transitions as well as ages.
 
 **SEO title:** 13 to 30 Is Not a Generation | Youthful Futures
 
-**Meta description:** A teenager and a thirty-year-old are not one demographic. The first Youthful Futures essay asks what young people actually share in a rapidly changing world.
+**Meta description:** Youth programmes are often defined by age. Prasanth Nori makes the case for funders to name the transitions young people are in, and support the months between.
 
-**Tags:** youth, generations, adulthood, future, demography
+**Tags:** youth, funders, philanthropy, transitions, demography
 
 **Suggested related articles:** [Adult Information, Child Power](/youthful-futures/adult-information-child-power/), [The Broken Handoff](/youthful-futures/the-broken-handoff/), [Adulthood Has Lost Its Timetable](/youthful-futures/adulthood-has-lost-its-timetable/)
 
-We have become very comfortable talking about generations. Gen Z believes this. Gen Alpha behaves like that. Millennials ruined something else. The categories are convenient because they turn hundreds of millions of people into something that can fit inside a headline.
+When people talk about why it's so hard to fund youth programmes well, they always point to delivery: not enough trained people, short timelines, messy data, partners stretched too thin. That is definitely a real problem. But I'm convinced an equally big reason shows up much earlier, in one small word we all use in proposals, reports and strategies: "youth".
 
-They are also a strange way to understand a 13-year-old growing up today.
+Think about who that word is holding. A 13-year-old whose phone gets taken away before bed. A 17-year-old picking subjects that could decide the next ten years. A 21-year-old who is studying, working and caring for a parent, all in the same week. A 24-year-old with a job offer in another city and a family that isn't ready to let her go. A 29-year-old managing a team and wondering if they'll ever afford a home. All of them are youth, and all of them need something completely different from us.
 
-Consider what sits inside the age range of 13 to 30. At thirteen, somebody may still have their phone taken away by a parent before bed. At seventeen, they may be choosing subjects that supposedly determine the rest of their life. At twenty-one, they may be leaving university, caring for family, working full-time, looking for work or doing all four. At twenty-nine, they may be managing people at work while still wondering whether they can afford a home, whether they want children and what exactly being an adult was supposed to feel like.
+Having managed grants and worked inside programmes, I understand why we do it. A grant needs a boundary, and age is the easiest one to draw -> you can count it, compare it and report on it. But two people of the same age can be living in different worlds. In 2025, 99% of young people in high-income countries used the internet. In low-income countries, it was 38%.[^01-itu] Where they live is shifting too: UNICEF projects that by the 2050s, South Asia and two regions of Africa (Eastern and Southern, West and Central) will have the world's largest child populations, while children become a smaller share of many ageing societies.[^01-unicef]
 
-Calling all of them a generation tells us something about when they were born. It tells us surprisingly little about the lives they are living.
+What young people do share is that they're in the middle of a transition. [School to work](/youthful-futures/the-broken-handoff/), dependence to making their own decisions, the family they were born into to the life they choose. Often it's two or three of these at once, with no pause button. And the space between stages is where people can get stuck. In 2023, one in five young people globally was not in employment, education or training.[^01-ilo] They may have finished one programme and not be ready for the next, and that in-between time is harder to see, so it's harder to design for.
 
-The differences become much larger when we leave the boundaries of a single country. A teenager growing up in a wealthy neighbourhood of Toronto may have more material circumstances in common with a teenager in Singapore than with another teenager several hundred kilometres away. A young woman and young man born on the same day may inherit radically different amounts of freedom. A twenty-four-year-old in a country with a shrinking workforce may enter a labour market desperate for workers; another in a country with a rapidly expanding youth population may be one of thousands competing for each formal job.
+None of this is a story about a hopeless generation. UNFPA heard from more than 108,000 internet-connected young adults aged 18 to 39 across 73 countries, and two-thirds felt positive about the future, even with their worries about conflict, money and inequality.[^01-unfpa] They're already moving. The question is who is alongside them when the ground shifts.
 
-This divergence will matter more. UNICEF estimates that the world's child population will remain roughly 2.3 billion into the 2050s, but where those children live will change considerably. South Asia will remain home to one of the world's largest child populations, while Eastern and Southern Africa and West and Central Africa will become increasingly important. At the same time, children will make up a smaller share of many ageing societies. Three in five children are projected to live in cities by the 2050s.[^01-unicef]
+Funders are in a great position to be, because they can see across stages that a school, an employer or a single non-profit usually can't. Adding five more years to an age range adds more young people to the count while multiplying the needs, freedoms and risks one programme has to hold. Reach matters, but so does naming the transition, supporting the months in between, and asking young people what would help them get through it.
 
-The experience of being young is not converging toward one universal childhood. In several important ways, it may be diverging.
-
-Technology complicates this further. Young people are the most connected age group humanity has ever produced. In 2025, 82 per cent of people aged 15 to 24 used the internet globally, compared with 72 per cent of the rest of the population.[^01-itu]
-
-But even that apparently global experience conceals enormous inequality. Youth internet use was estimated at 99 per cent in high-income countries and 38 per cent in low-income countries in the same ITU dataset.[^01-itu] A supposedly shared digital generation does not share the same digital world.
-
-So perhaps generation is not the most useful unit of analysis.
-
-What seems more interesting is **transition**.
-
-Between roughly 13 and 30, human beings pass through an unusual concentration of transitions. They move from dependence toward autonomy. From [education toward work](/youthful-futures/the-broken-handoff/). From families they inherit toward relationships and perhaps families they choose. From identities largely organised for them toward identities they construct for themselves.
-
-They acquire political beliefs, sexual identities, professional ambitions, financial responsibilities and ideas about what a good life looks like.
-
-And the institutions surrounding these transitions are [changing at different speeds](/youthful-futures/adulthood-changed/).
-
-A teenager can access more information than the largest libraries available to previous generations, but still attend a school organised around information scarcity.
-
-A university graduate can use artificial intelligence capable of performing professional tasks that previous generations spent years learning, then discover that employers still want experience for an entry-level position.
-
-A young adult can encounter thousands of potential romantic partners through a screen while finding stable relationships difficult to build.
-
-Someone can technically work from almost anywhere while being unable to afford a home anywhere near the economic centre where the work exists.
-
-This is what interests me about young people now. Not whether they are softer, smarter, more anxious, more entitled or more progressive than the people who came before them.
-
-The more useful question is what happens when **the environment in which people are expected to grow up changes faster than our ideas of what growing up is supposed to look like**.
-
-There are real reasons for concern. Globally, one in seven 10-to-19-year-olds experiences a mental disorder. Suicide is the third leading cause of death among people aged 15 to 29.[^01-who] One in five young people globally was outside employment, education or training in 2023.[^01-ilo]
-
-But beginning with crisis would be a mistake.
-
-In one of the largest recent surveys of young adults, UNFPA heard from more than 108,000 internet-connected people aged 18 to 39 across 73 countries. Two-thirds said they felt somewhat or very positive about the future despite worries about conflict, economic insecurity and inequality. More than two-thirds wanted to marry or live with a partner. The survey is not nationally representative, but its geographical breadth is a useful warning against assuming that young adulthood is simply collapsing into despair.[^01-unfpa]
-
-Young people are not merely victims of technological and economic change either. They are often its earliest experimenters. They build communities in places adults barely understand, learn skills through systems schools did not create, invent new kinds of work and routinely use tools that institutions are still holding committees to discuss.
-
-The point of **Youthful Futures** is therefore not to diagnose a generation.
-
-It is to look closely at the environments in which young people are becoming themselves.
-
-Sometimes that will mean asking uncomfortable questions about schools, employers, technology companies, cities and families. Sometimes it will require asking uncomfortable questions about young people themselves. Most often, I suspect, it will mean discovering that the familiar argument between "young people need to change" and "society needs to change" is less useful than we think.
-
-The people who are thirteen today will be thirty in 2043.
-
-Instead of asking what generation they belong to, perhaps we should be asking a harder question.
-
-**What kind of adulthood are we preparing them for?**
+I'd love to [hear from people who fund this work](/#connect): which in-between moment is hardest to support right now?
 
 ### Sources and notes
 
-[^01-unicef]: UNICEF, *The State of the World's Children 2024: The Future of Childhood in a Changing World*. https://www.unicef.org/reports/state-of-worlds-children/2024
 [^01-itu]: International Telecommunication Union, *Facts and Figures 2025: Youth Internet use*. https://www.itu.int/itu-d/reports/statistics/2025/10/15/ff25-youth-internet-use/
-[^01-who]: World Health Organization, *Mental health of adolescents*, updated 1 September 2025. https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health
+[^01-unicef]: UNICEF, *The State of the World's Children 2024: The Future of Childhood in a Changing World*. https://www.unicef.org/reports/state-of-worlds-children/2024
 [^01-ilo]: International Labour Organization, *Global Employment Trends for Youth 2024: In figures*. https://www.ilo.org/resource/article/global-employment-trends-youth-2024-figures
 [^01-unfpa]: UNFPA, *Lives, Choices and Futures: Demographic Futures Survey*, 2026. The report covers internet-connected respondents aged 18–39 across 73 countries and explicitly cautions that findings are not nationally representative. https://www.unfpa.org/demographic-futures-survey-choices-lives-futures
 

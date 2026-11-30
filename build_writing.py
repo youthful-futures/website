@@ -160,6 +160,8 @@ def series_page(data):
 
 
 def essay_page(e, prev, nxt):
+    rev = S.REVISED.get(e["slug"])
+    updated = f' · Updated <time datetime="{rev}">{S.human_date(rev)}</time>' if rev else ""
     notes = {nid: i + 1 for i, (nid, _) in enumerate(e["defs"])}
     paras = "\n".join(f"        <p>{inline(p, notes)}</p>" for p in e["body"])
     sources = "\n".join(
@@ -176,7 +178,7 @@ def essay_page(e, prev, nxt):
         <p class="label label--celadon"><a href="/writing/">{SERIES}</a> · Essay {e['num']} of 12</p>
         <h1>{inline(e['title'])}</h1>
         <p class="essay-head__dek">{inline(e['dek'])}</p>
-        <p class="essay-head__meta">By <a href="/about/#prasanth-nori">{S.FOUNDER['name']}</a> · <time datetime="{S.PUBLISHED}">{S.human_date(S.PUBLISHED)}</time> · {minutes(e)} min read</p>
+        <p class="essay-head__meta">By <a href="/about/#prasanth-nori">{S.FOUNDER['name']}</a> · <time datetime="{S.PUBLISHED}">{S.human_date(S.PUBLISHED)}</time>{updated} · {minutes(e)} min read</p>
       </div>
     </header>
 
@@ -222,7 +224,7 @@ def essay_page(e, prev, nxt):
          "headline": e["title"], "description": e["description"], "inLanguage": "en-GB",
          "image": f"{SITE}/assets/img/04-First-post-1200x627.png",
          "wordCount": sum(len(p.split()) for p in e["body"]), "keywords": ", ".join(e["tags"]),
-         "datePublished": S.PUBLISHED, "dateModified": S.UPDATED,
+         "datePublished": S.PUBLISHED, "dateModified": S.REVISED.get(e["slug"], S.UPDATED),
          "author": S.founder_person(), "publisher": S.org_ref(),
          "isPartOf": {"@id": f"{SITE}/writing/#collection"}, "position": e["num"]},
         S.breadcrumbs(("Writing", "/writing/"), (e["title"], f"/writing/{e['slug']}/")))

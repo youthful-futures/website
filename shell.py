@@ -28,6 +28,7 @@ SOCIAL = [
 ]
 
 PUBLISHED = "2026-10-24"   # the site and essay series went live
+REVISED = {"13-to-30-is-not-a-generation": "2026-11-30"}  # essays rewritten after publication
 UPDATED = "2026-11-29"     # last substantive content change (bylines, About, Partners, founder bio)
 
 NAV = [("About", "/about/"), ("Partners", "/partners/"), ("Writing", "/writing/"), ("Contact", "/#connect")]
