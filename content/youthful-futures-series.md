@@ -64,36 +64,30 @@ The question running through the series is simple:
 
 **Slug:** `/youthful-futures/13-to-30-is-not-a-generation/`
 
-**Dek:** "Youth" is one small word holding very different lives. A case for funders to look at transitions as well as ages.
+**Dek:** Why age is a poor way to define a youth programme, and what funders could look at too.
 
 **SEO title:** 13 to 30 Is Not a Generation | Youthful Futures
 
-**Meta description:** Youth programmes are often defined by age. Prasanth Nori makes the case for funders to name the transitions young people are in, and support the months between.
+**Meta description:** Youth programmes are usually defined by age. Prasanth Nori on what that hides, and why funders should look at the transitions people are in.
 
 **Tags:** youth, funders, philanthropy, transitions, demography
 
 **Suggested related articles:** [Adult Information, Child Power](/youthful-futures/adult-information-child-power/), [The Broken Handoff](/youthful-futures/the-broken-handoff/), [Adulthood Has Lost Its Timetable](/youthful-futures/adulthood-has-lost-its-timetable/)
 
-When people talk about why it's so hard to fund youth programmes well, they always point to delivery: not enough trained people, short timelines, messy data, partners stretched too thin. That is definitely a real problem. But I'm convinced an equally big reason shows up much earlier, in one small word we all use in proposals, reports and strategies: "youth".
+When people talk about why youth programmes are so hard to get right, they usually point to delivery: trained facilitators, short grant cycles, reporting, partners stretched across too many projects. That is definitely a real problem. But I'm convinced an equally big reason sits in the design, long before anyone is hired or a first session is run. It comes down to defining the group by age, then asking one curriculum, one calendar and one set of indicators to work for people whose lives have very little in common.
 
-Think about who that word is holding. A 13-year-old whose phone gets taken away before bed. A 17-year-old picking subjects that could decide the next ten years. A 21-year-old who is studying, working and caring for a parent, all in the same week. A 24-year-old with a job offer in another city and a family that isn't ready to let her go. A 29-year-old managing a team and wondering if they'll ever afford a home. All of them are youth, and all of them need something completely different from us.
+Take a single batch of 18 to 25-year-olds in a skilling programme. One is still in college and can only come after four. Another finished two years ago, has applied everywhere and no longer believes a certificate will help. Someone else is the only earner at home, so every day of training is a day without pay. One has an offer in another city and a family that won't let her move. Another has never used a laptop and is sitting beside someone who has been freelancing online since school -> and all of them fill in the same baseline form and count as the same kind of "youth beneficiary".
 
-Having managed grants and worked inside programmes, I understand why we do it. A grant needs a boundary, and age is the easiest one to draw -> you can count it, compare it and report on it. But two people of the same age can be living in different worlds. In 2025, 99% of young people in high-income countries used the internet. In low-income countries, it was 38%.[^01-itu] Where they live is shifting too: UNICEF projects that by the 2050s, South Asia and two regions of Africa (Eastern and Southern, West and Central) will have the world's largest child populations, while children become a smaller share of many ageing societies.[^01-unicef]
+Having worked on grants and inside programmes, I understand why it ends up this way. Most workplaces wouldn't put an intern, a new manager and someone returning after three years of caregiving through the same training because they happen to be 24. But a grant has to draw a line somewhere, and age is easy to check, compare and report. It just hides a lot. In 2025, an estimated 99% of people aged 15 to 24 in high-income countries used the internet. In low-income countries it was 38%.[^01-itu] A digital programme for "youth" is a different proposition in each, even before you get to income, gender, or who is allowed to leave the house.
 
-What young people do share is that they're in the middle of a transition. [School to work](/youthful-futures/the-broken-handoff/), dependence to making their own decisions, the family they were born into to the life they choose. Often it's two or three of these at once, with no pause button. And the space between stages is where people can get stuck. In 2023, one in five young people globally was not in employment, education or training.[^01-ilo] They may have finished one programme and not be ready for the next, and that in-between time is harder to see, so it's harder to design for.
+What matters more is the transition someone is in: leaving school, [looking for a first job](/youthful-futures/the-broken-handoff/), moving cities, going back to work, starting to support a family. People are often in two or three of these together. In 2023, one in five people aged 15 to 24 globally was not in employment, education or training,[^01-ilo] and that one number covers someone between courses, someone who has given up looking and someone caring for a child full time. They need different things: a stipend, a placement, childcare, a person who picks up the phone. Age gets most of the attention because you can count it. Where someone is stuck takes longer to find out, so it is harder to build into a proposal or a budget.
 
-None of this is a story about a hopeless generation. UNFPA heard from more than 108,000 internet-connected young adults aged 18 to 39 across 73 countries, and two-thirds felt positive about the future, even with their worries about conflict, money and inequality.[^01-unfpa] They're already moving. The question is who is alongside them when the ground shifts.
-
-Funders are in a great position to be, because they can see across stages that a school, an employer or a single non-profit usually can't. Adding five more years to an age range adds more young people to the count while multiplying the needs, freedoms and risks one programme has to hold. Reach matters, but so does naming the transition, supporting the months in between, and asking young people what would help them get through it.
-
-I'd love to [hear from people who fund this work](/#connect): which in-between moment is hardest to support right now?
+Adding five more years to an age band adds more people to the target while multiplying the schedules, responsibilities, skill levels and constraints colliding in the same programme. Reach matters, but protecting a programme's ability to respond through smaller, better-defined groups, time to understand them before the design is fixed, and budgets that can move once you do, matters just as much.
 
 ### Sources and notes
 
 [^01-itu]: International Telecommunication Union, *Facts and Figures 2025: Youth Internet use*. https://www.itu.int/itu-d/reports/statistics/2025/10/15/ff25-youth-internet-use/
-[^01-unicef]: UNICEF, *The State of the World's Children 2024: The Future of Childhood in a Changing World*. https://www.unicef.org/reports/state-of-worlds-children/2024
 [^01-ilo]: International Labour Organization, *Global Employment Trends for Youth 2024: In figures*. https://www.ilo.org/resource/article/global-employment-trends-youth-2024-figures
-[^01-unfpa]: UNFPA, *Lives, Choices and Futures: Demographic Futures Survey*, 2026. The report covers internet-connected respondents aged 18–39 across 73 countries and explicitly cautions that findings are not nationally representative. https://www.unfpa.org/demographic-futures-survey-choices-lives-futures
 
 ---
 
